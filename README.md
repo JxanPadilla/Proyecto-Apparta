@@ -1,54 +1,22 @@
-# CodeIgniter 4 Framework
+# APPARTA
 
-## What is CodeIgniter?
+## PROYECTO DE AULA
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+Apparta es una aplicación web diseñada para optimizar la gestión de reservas en restaurantes. Su objetivo principal es ofrecer a los administradores de un restaurante una herramienta intuitiva y eficiente que permita controlar
+todos los aspectos relacionados con las mesas y las reservas, garantizando una experiencia organizada tanto para el negocio como para los clientes. 
+La plataforma presenta funcionalidades clave como administración de perfiles, gestión de usuarios y control detallado de las mesas y reservas, todo desde una interfaz amigable y accesible.
 
-This repository holds the distributable version of the framework.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+## Arquitectura
 
-The user guide corresponding to the latest version of the framework can be found
-[here](https://codeigniter4.github.io/userguide/).
+Este proyecto web fue desarrollado en CodeIgniter 4, el cual es un framework web PHP full-stack, y la base de datos se trabajó con MySQL. El cliente interactúa vía navegador, el servidor expone controladores y modelos para gestionar 
+las entidades Usuario, Mesa y Reserva. El despliegue de la base de datos del proyecto se realizó en Clever Cloud, y el proyecto fue alojado en InfinityFree que es un web hosting gratis.
 
-## Important Change with index.php
+## Tecnologia Usadas
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
-
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
-
-**Please** read the user guide for a better explanation of how CI4 works!
-
-## Repository Management
-
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
-
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
-
-## Contributing
-
-We welcome contributions from the community.
-
-Please read the [*Contributing to CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) section in the development repository.
-
-## Server Requirements
-
-PHP version 7.4 or higher is required, with the following extensions installed:
-
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
-
-Additionally, make sure that the following extensions are enabled in your PHP:
-
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+• Lenguaje: PHP. 
+• Framework: CodeIgniter 4. 
+• Base de datos: MySQL. 
+• Front-end: HTML, CSS, JavaScript, Bootstrap. 
+• Control de versiones: Git. 
+• Hosting: Clever Cloud, InfinityFree. 
