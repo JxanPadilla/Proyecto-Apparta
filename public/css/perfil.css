@@ -1,0 +1,118 @@
+
+.fondo-perfil {
+  width: 100%;
+  background: url("../img/hero-bg.jpg");
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.fondo-perfil:before {
+  content: "";
+  background: rgba(0, 0, 0, 0.6);
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.section-title {
+  padding-top: 15px;
+  padding-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 0;
+  line-height: 1px;
+  margin: 0 0 5px 0;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #888888;
+  font-family: "Poppins", sans-serif;
+}
+
+.section-title h2::after {
+  content: "";
+  width: 120px;
+  height: 1px;
+  display: inline-block;
+  background: #ff9e9e;
+  margin: 4px 10px;
+}
+
+.info{
+  padding: 25px 5px;
+}
+
+.actualizar{
+  border-radius: 4px;
+  background-color: #ff5151;
+  border: none;
+  transition: 0.4s;
+}
+
+.actualizar:hover{
+  background-color: #f83535;
+}
+
+.cuadros{
+  background-color: rgba(255, 255, 255, 0.813);
+  box-shadow: 0px 0px 25px #222;
+  backdrop-filter: blur(10px);
+}
+
+.portfolio a .card{
+  transition: 0.40s;
+}
+
+.portfolio a .card:hover{
+  box-shadow: 0px 0 25px 0 rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+.opciones{
+  position:absolute;
+  width: auto;
+  height: 30px;
+  right: 18px;
+  top: 10px;
+  z-index: 1;
+}
+
+:root {
+  --color-activa: #13e000;
+  --color-confirmada: #d1e000;
+  --color-finalizada: #0086e0;
+  --color-cancelada: #ff2020;
+}
+
+.estado {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.estado button {
+  background-color: initial;
+  border: 0;
+  transition: 1s all;
+  color: var(--color-desocupado);
+}
+
+.confirmada{
+  color: var(--color-confirmada);
+}
+
+.activa{
+  color: var(--color-activa);
+}
+
+.finalizada{
+  color: var(--color-finalizada);
+}
+
+.cancelada{
+  color: var(--color-cancelada);
+}
